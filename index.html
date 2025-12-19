@@ -68,7 +68,7 @@
                 <strong style="color: ${profit >= 0 ? 'green' : 'red'}">预估净利: $${profit.toFixed(2)}</strong>
             `;
 
-            // 保存数据 (关键！每次计算都存一下)
+            // 保存数据 (关键！每次计算都存一)
             localStorage.setItem('savedPrice', price);
             localStorage.setItem('savedCost', cost);
         }
